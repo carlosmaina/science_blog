@@ -1,0 +1,273 @@
+.magazine-gallery {
+	padding: 2rem 0;
+}
+
+.gallery-controls {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 3rem;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+}
+
+.category-filter {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.category-btn {
+	background: #f0f0f0;
+	border: none;
+	padding: 0.5rem 1.2rem;
+	border-radius: 20px;
+	font-family: "Georgia", serif;
+	font-size: 0.9rem;
+	color: #666;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+	background: #e0e0e0;
+	color: #333;
+}
+
+.category-btn.active {
+	background: #1a1a1a;
+	color: white;
+}
+
+.search-box {
+	position: relative;
+	min-width: 250px;
+}
+
+.search-box input {
+	width: 100%;
+	padding: 0.8rem 2.5rem 0.8rem 1rem;
+	border: 1px solid #ddd;
+	border-radius: 25px;
+	font-family: "Georgia", serif;
+	font-size: 0.95rem;
+	transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+	outline: none;
+	border-color: #d4af37;
+	box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+.search-icon {
+	position: absolute;
+	right: 1rem;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #666;
+}
+
+.magazine-card {
+	background: white;
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+	transition: all 0.3s ease;
+}
+
+.magazine-card:hover {
+	transform: translateY(-10px);
+	box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.magazine-cover {
+	position: relative;
+	height: 250px;
+	background: linear-gradient(135deg, #1a1a1a, #333);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.cover-placeholder {
+	position: relative;
+	width: 80%;
+	height: 80%;
+	background: linear-gradient(45deg, #2c2c2c, #404040);
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+
+.cover-icon {
+	font-size: 4rem;
+	opacity: 0.8;
+	transition: all 0.3s ease;
+}
+
+.cover-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(26, 26, 26, 0.85);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	opacity: 0;
+	transition: opacity 0.3s ease;
+}
+
+.magazine-cover:hover .cover-overlay {
+	opacity: 1;
+}
+
+.magazine-cover:hover .cover-icon {
+	transform: scale(1.1);
+}
+
+.preview-btn {
+	background: #d4af37;
+	color: #1a1a1a;
+	border: none;
+	padding: 0.8rem 1.5rem;
+	border-radius: 4px;
+	font-family: "Georgia", serif;
+	font-weight: bold;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.preview-btn:hover {
+	background: #fff;
+	transform: scale(1.05);
+}
+
+.magazine-badge {
+	position: absolute;
+	top: 1rem;
+	right: 1rem;
+	background: #d4af37;
+	color: #1a1a1a;
+	padding: 0.3rem 0.8rem;
+	border-radius: 4px;
+	font-family: "Georgia", serif;
+	font-size: 0.8rem;
+	font-weight: bold;
+}
+
+.magazine-info {
+	padding: 1.5rem;
+}
+
+.magazine-info h3 {
+	font-family: "Times New Roman", serif;
+	font-size: 1.3rem;
+	color: #1a1a1a;
+	margin-bottom: 1rem;
+	line-height: 1.4;
+}
+
+.magazine-meta {
+	display: flex;
+	gap: 1rem;
+	margin-bottom: 1rem;
+	flex-wrap: wrap;
+}
+
+.meta-item {
+	display: flex;
+	align-items: center;
+	gap: 0.3rem;
+	font-size: 0.9rem;
+	color: #666;
+}
+
+.meta-icon {
+	font-size: 0.9rem;
+}
+
+.magazine-desc {
+	color: #666;
+	font-size: 0.95rem;
+	line-height: 1.6;
+	margin-bottom: 1.5rem;
+}
+
+.magazine-actions {
+	display: flex;
+	gap: 0.8rem;
+}
+
+.action-btn {
+	flex: 1;
+	padding: 0.7rem;
+	border: none;
+	border-radius: 6px;
+	font-family: "Georgia", serif;
+	font-size: 0.9rem;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.action-btn.primary {
+	background: #1a1a1a;
+	color: white;
+}
+
+.action-btn.primary:hover {
+	background: #d4af37;
+	color: #1a1a1a;
+}
+
+.action-btn.secondary {
+	background: #f0f0f0;
+	color: #333;
+}
+
+.action-btn.secondary:hover {
+	background: #e0e0e0;
+}
+
+.no-results {
+	text-align: center;
+	padding: 4rem 2rem;
+}
+
+.no-results-icon {
+	font-size: 4rem;
+	margin-bottom: 1.5rem;
+	opacity: 0.5;
+}
+
+.no-results h3 {
+	font-family: "Times New Roman", serif;
+	font-size: 1.8rem;
+	color: #666;
+	margin-bottom: 1rem;
+}
+
+.no-results p {
+	color: #888;
+	max-width: 400px;
+	margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+	.gallery-controls {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.search-box {
+		min-width: 100%;
+	}
+
+	.magazine-actions {
+		flex-direction: column;
+	}
+}
